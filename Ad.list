@@ -1,0 +1,115 @@
+# 红果短剧——电商推广素材
+host, p3-item.ecombdimg.com, reject
+host, p26-item.ecombdimg.com, reject
+host, p3-aio.ecombdimg.com, reject
+
+# 红果 / 字节系：广告接口
+host, ads0-normal-lq.zijieapi.com, reject
+host, ads1-normal-lq.zijieapi.com, reject
+host, ads2-normal-lq.zijieapi.com, reject
+host, ads3-normal.zijieapi.com, reject
+host, ads3-normal-hl.zijieapi.com, reject
+host, ads3-normal-lf.zijieapi.com, reject
+host, ads3-normal-lq.zijieapi.com, reject
+host, ads4-normal-lq.zijieapi.com, reject
+host, ads5-normal.zijieapi.com, reject
+host, ads5-normal-hl.zijieapi.com, reject
+host, ads5-normal-lf.zijieapi.com, reject
+host, ads5-normal-lq.zijieapi.com, reject
+host, ad.toutiao.com, reject
+host, dm.toutiao.com, reject
+host, adshare.toutiao.com, reject
+host-wildcard, ads*-*.zijieapi.com, reject
+host-wildcard, ads*-*.snssdk.com, reject
+host-wildcard, ads*-*.toutiao.com, reject
+host-wildcard, ads*-*.fqnovel.com, reject
+host-wildcard, ads*-*.amemv.com, reject
+host-wildcard, ad-*.zijieapi.com, reject
+host-wildcard, ad-*.snssdk.com, reject
+
+# Adjust 归因
+host, s2s.adjust.cn, reject
+host, s2s.adjust.com, reject
+host, app.adjust.cn, reject
+host, app.adjust.world, reject
+host, app.adjust.com, reject
+
+# 红果 / 字节系：广告素材及小游戏 SDK
+host, p3-ad-sign.byteimg.com, reject
+host, p6-ad-sign.byteimg.com, reject
+host, p9-ad-sign.byteimg.com, reject
+host, p9-mgsdk-sign.byteimg.com, reject
+host, lf3-mgsdk-sign.dailygn.com, reject
+host-suffix, dailygn.com, reject
+host-keyword, mgsdk, reject
+host-keyword, -ad-sign, reject
+host-wildcard, p*-ad-sign.byteimg.com, reject
+host-wildcard, p*-ad.byteimg.com, reject
+
+# 红果 / 字节系：穿山甲及聚合广告联盟
+host, pangolin.snssdk.com, reject
+host-suffix, pangolin-sdk-toutiao.com, reject
+host-suffix, pangolin-sdk-toutiao-b.com, reject
+host-suffix, pangolin-sdk-toutiao1.com, reject
+host-suffix, pglstatp-toutiao-b.com, reject
+host-suffix, csjplatform.com, reject
+host-suffix, byteadverts.com, reject
+host-suffix, ctobsnssdk.com, reject
+host-suffix, pangle.io, reject
+host-suffix, oceanengine.com, reject
+host-keyword, pangolin, reject
+host-keyword, pglstatp-toutiao, reject
+
+# 红果 / 字节系：数据监控、日志及广告跳转
+host, mon11-misc-hl.fqnovel.com, reject
+host, mon11-misc-lf.fqnovel.com, reject
+host, mon11-misc-lq.fqnovel.com, reject
+host, mon.snssdk.com, reject
+host, log.snssdk.com, reject
+host, extlog.snssdk.com, reject
+host, analytics.snssdk.com, reject
+host, mcs.snssdk.com, reject
+host, bds.snssdk.com, reject
+host, dig.bdurl.net, reject
+host, zlink.ugsdk.cn, reject
+host, mon.toutiaocloud.com, reject
+host, mon.toutiaocloud.net, reject
+host, applog.fqnovel.com, reject
+host-wildcard, mon*-*.fqnovel.com, reject
+host-wildcard, mon*-*.snssdk.com, reject
+host-wildcard, mon*-*.zijieapi.com, reject
+host-wildcard, log*-*.fqnovel.com, reject
+
+# TikTok 广告节点
+host, v16a.tiktokv.com, reject
+host, v19a.tiktokv.com, reject
+
+# 国内第三方广告联盟
+host-suffix, gdt.qq.com, reject
+host-suffix, e.qq.com, reject
+host-suffix, mobads.baidu.com, reject
+host-suffix, e.kuaishou.com, reject
+
+# 航旅纵横广告及数据追踪
+host, umestartup.umetrip.com, reject
+host, event.umetrip.com, reject
+host, opactivity.umetrip.com, reject
+host, bda.umetrip.com, reject
+host, sensors.umetrip.com.cn, reject
+
+# 全球通用广告及追踪
+host-keyword, admarvel, reject
+host-keyword, admaster, reject
+host-keyword, adsage, reject
+host-keyword, adsmogo, reject
+host-keyword, guanggao, reject
+host-keyword, omniture, reject
+host-suffix, adjust.io, reject
+host-suffix, appsflyer.com, reject
+host-suffix, umeng.com, reject
+host-suffix, cnzz.com, reject
+host-suffix, adobestats.io, reject
+host-suffix, adobestats.com, reject
+
+# 微信广告
+host, ad.weixin.qq.com, reject
