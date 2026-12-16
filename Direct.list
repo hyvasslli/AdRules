@@ -1,0 +1,23 @@
+# 工程设计与期刊
+host-suffix, co188.com, direct
+host-suffix, autodesk.com, direct
+host-suffix, jsvf.cbpt.cnki.net, direct
+
+# 文档与学习
+host-suffix, sejda.com, direct
+host-suffix, 360doc.com, direct
+host-suffix, doc88.com, direct
+host-suffix, docin.com, direct
+host-suffix, book118.com, direct
+host-suffix, zhixue.com, direct
+
+# 企业与招聘
+host-suffix, tianyancha.com, direct
+host-suffix, qcc.com, direct
+host-suffix, qccdata.com, direct
+host-suffix, 51job.com, direct
+
+# 网站工具与软件下载
+host-suffix, chinaz.com, direct
+host-suffix, global.synologydownload.com, direct
+host-suffix, packages.synocommunity.com, direct

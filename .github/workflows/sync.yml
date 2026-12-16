@@ -2,7 +2,7 @@ name: Sync Mihomo
 on:
   push:
     branches: [main]
-    paths: [Ad.list, build.py, .github/workflows/sync.yml]
+    paths: [Ad.list, Direct.list, build.py, .github/workflows/sync.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,9 +19,9 @@ jobs:
       - run: python3 build.py
       - name: Commit changed provider
         run: |
-          git add Ad.yaml
+          git add Ad.yaml Direct.yaml
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Sync Mihomo rules from Ad.list"
+          git commit -m "Sync Mihomo rules from QX lists"
           git push origin HEAD:main
