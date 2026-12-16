@@ -1,0 +1,6 @@
+# 微信解析与登录。每行一个完整主机名，仅从合并拦截表排除。
+dns.weixin.qq.com
+aedns.weixin.qq.com
+dns.weixin.qq.com.cn
+dns.wechat.com
+apd-pcdnwxlogin.teg.tencent-cloud.net
