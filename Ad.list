@@ -52,7 +52,6 @@ host-wildcard, p*-ad.byteimg.com, reject
 host-wildcard, p*-novel-sign.byteimg.com, reject
 host-wildcard, p*-sign.douyinpic.com, reject
 host-wildcard, p*-novel.byteimg.com, reject
-host-wildcard, p*-novel-sign.byteimg.com, reject
 
 # 红果 / 字节系：穿山甲及聚合广告联盟
 host, pangolin.snssdk.com, reject

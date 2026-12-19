@@ -9,8 +9,8 @@ TYPES = {'host': 'DOMAIN', 'host-suffix': 'DOMAIN-SUFFIX',
          'host-keyword': 'DOMAIN-KEYWORD', 'host-wildcard': 'DOMAIN-REGEX'}
 
 
-def convert(lines, policy='reject'):
-    seen = set()
+def convert(lines, policy='reject', source='input'):
+    seen = {}
     for number, line in enumerate(lines, 1):
         line = line.strip()
         if not line or line.startswith(('#', ';')):
@@ -35,14 +35,15 @@ def convert(lines, policy='reject'):
             raise ValueError(f'Line {number}: use host-wildcard')
         rule = f'{TYPES[kind]},{domain}'
         if rule in seen:
-            raise ValueError(f'Line {number}: duplicate rule')
-        seen.add(rule)
+            print(f'{source}:{number}: skipped duplicate of line {seen[rule]}')
+            continue
+        seen[rule] = number
         yield rule
 
 
 def build(name, policy):
     source = ROOT / f'{name}.list'
-    rules = list(convert(source.read_text(encoding='utf-8').splitlines(), policy))
+    rules = list(convert(source.read_text(encoding='utf-8').splitlines(), policy, source.name))
     if not rules:
         raise ValueError(f'{name}: empty rule set')
     output = f'# Generated from {name}.list by build.py\npayload:\n'
