@@ -48,8 +48,6 @@ host-keyword, mgsdk, reject
 host-keyword, -ad-sign, reject
 host-wildcard, p*-ad-sign.byteimg.com, reject
 host-wildcard, p*-ad.byteimg.com, reject
-host-wildcard, p*-novel-sign.byteimg.com, reject
-host-wildcard, p*-sign.douyinpic.com, reject
 host-wildcard, p*-novel.byteimg.com, reject
 host, pangolin.snssdk.com, reject
 host-suffix, pangolin-sdk-toutiao.com, reject

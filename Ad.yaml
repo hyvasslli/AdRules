@@ -47,8 +47,6 @@ payload:
   - 'DOMAIN-KEYWORD,-ad-sign'
   - 'DOMAIN-REGEX,^p.*-ad-sign\.byteimg\.com$'
   - 'DOMAIN-REGEX,^p.*-ad\.byteimg\.com$'
-  - 'DOMAIN-REGEX,^p.*-novel-sign\.byteimg\.com$'
-  - 'DOMAIN-REGEX,^p.*-sign\.douyinpic\.com$'
   - 'DOMAIN-REGEX,^p.*-novel\.byteimg\.com$'
   - 'DOMAIN,pangolin.snssdk.com'
   - 'DOMAIN-SUFFIX,pangolin-sdk-toutiao.com'
