@@ -3,6 +3,11 @@ host, p3-item.ecombdimg.com, reject
 host, p26-item.ecombdimg.com, reject
 host, p3-aio.ecombdimg.com, reject
 
+# 红果短剧：视频广告。保留 reading-videocdn 正片节点
+host, v5-reading-ad.qznovelvod.com, reject
+host, v5-dj-reading-ad.qznovelvod.com, reject
+host-wildcard, v*-reading-ad.qznovelvod.com, reject
+
 # 红果 / 字节系：广告接口
 host, ads0-normal-lq.zijieapi.com, reject
 host, ads1-normal-lq.zijieapi.com, reject
