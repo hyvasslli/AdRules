@@ -31,6 +31,10 @@ host, s2s.adjust.com, reject
 host, app.adjust.cn, reject
 host, app.adjust.world, reject
 host, app.adjust.com, reject
+host, p9-novel-sign.byteimg.com, reject
+host, p3-sign.douyinpic.com, reject
+host, p3-novel.byteimg.com, reject
+host, p3-novel-sign.byteimg.com, reject
 host, p3-ad-sign.byteimg.com, reject
 host, p6-ad-sign.byteimg.com, reject
 host, p9-ad-sign.byteimg.com, reject
@@ -41,6 +45,9 @@ host-keyword, mgsdk, reject
 host-keyword, -ad-sign, reject
 host-wildcard, p*-ad-sign.byteimg.com, reject
 host-wildcard, p*-ad.byteimg.com, reject
+host-wildcard, p*-novel-sign.byteimg.com, reject
+host-wildcard, p*-sign.douyinpic.com, reject
+host-wildcard, p*-novel.byteimg.com, reject
 host, pangolin.snssdk.com, reject
 host-suffix, pangolin-sdk-toutiao.com, reject
 host-suffix, pangolin-sdk-toutiao-b.com, reject
