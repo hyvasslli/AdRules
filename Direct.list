@@ -24,3 +24,12 @@ host-suffix, 51job.com, direct
 host-suffix, chinaz.com, direct
 host-suffix, global.synologydownload.com, direct
 host-suffix, packages.synocommunity.com, direct
+
+# 扫描全能王 CamScanner
+host, apm-collector-uc.intsig.net, direct
+host, ipv4-cs.intsig.net, direct
+host, download.intsig.net, direct
+host, cs8.intsig.net, direct
+host, open.camscanner.com, direct
+host, mo-premium.camscanner.com, direct
+host, algo-volc.camscanner.com, direct
