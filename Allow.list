@@ -4,3 +4,7 @@ aedns.weixin.qq.com
 dns.weixin.qq.com.cn
 dns.wechat.com
 apd-pcdnwxlogin.teg.tencent-cloud.net
+
+# Claude 登录验证及功能配置，出口由本地策略决定
+a.hcaptcha.com
+statsig.anthropic.com
