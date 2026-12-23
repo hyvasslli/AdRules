@@ -260338,7 +260338,6 @@ host-suffix, a.foxsportswisconsin.com, reject
 host-suffix, a.fxnetworks.com, reject
 host-suffix, a.getemoji.me, reject
 host-suffix, a.getflowbox.com, reject
-host-suffix, a.hcaptcha.com, reject
 host-suffix, a.hellowork.com, reject
 host-suffix, a.hibbett.com, reject
 host-suffix, a.highroadsolution.com, reject
@@ -283925,7 +283924,6 @@ host-suffix, statscollector.sd-rtn.com, reject
 host-suffix, statse-omtrdc.deka.de, reject
 host-suffix, statse.deka-etf.de, reject
 host-suffix, statsegg.cdngeek.com, reject
-host-suffix, statsig.anthropic.com, reject
 host-suffix, statsjs.klevu.com, reject
 host-suffix, statsmp2.emol.com, reject
 host-suffix, statss.smartdestinations.com, reject
